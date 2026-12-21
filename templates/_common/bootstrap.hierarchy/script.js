@@ -11,7 +11,7 @@ $(document).ready(function () {
 
   let $generated = $('.generated-on');
 
-  let timestamp = $generated.text();
+  let timestamp = $generated.text().trim();
   $generated.text('Report generated ' + moment(timestamp).fromNow());
   $generated.prop('title', new Date(timestamp).toISOString());
 });
